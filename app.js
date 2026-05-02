@@ -9,6 +9,9 @@ const API_URL = "https://api.github.com/users/";
 
 // Trigger data fetch on button click
 searchBtn.addEventListener("click", getData);
+inptEl.addEventListener("keydown", (evt) => {
+  if (event.key === "Enter") getData();
+});
 
 let user;
 
